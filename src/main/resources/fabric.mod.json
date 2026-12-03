@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "darkmedieval",
+  "version": "${version}",
+  "name": "Dark Medieval: Mutant Apocalypse",
+  "description": "A dark fantasy survival mod with medieval weapons and monster summoning relics.",
+  "authors": ["OpenAI"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": { "main": ["com.darkmedieval.DarkMedieval"] },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
